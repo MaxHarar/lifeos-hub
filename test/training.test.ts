@@ -23,9 +23,9 @@ const act = (type: string, distance_m: number, moving_s: number, name = type) =>
 
 describe("training", () => {
   test("only training readings: sleep, HRV with Garmin's balanced band (hrv_balanced_low, hrv_balanced_high), heart rate, body battery, weight, VO2 max and activity summaries travel; everything else in a Garmin day is dropped (ISC-122)", () => {
-    const c = compactDay("2026-12-08", day("2026-12-08", { sleep_duration_h: 7.432, garmin_sleep_score: 81, avg_sleep_hrv: 77, hrv_weekly_avg: 74, hrv_status: "balanced", hrv_balanced_low: 61, hrv_balanced_high: 88.4, hrv_5min_high: 120, resting_hr: 43, body_battery_max: 90, weight_kg: 107.2, vo2_max: 53.34,
+    const c = compactDay("2026-12-08", day("2026-12-08", { sleep_duration_h: 7.432, garmin_sleep_score: 81, avg_sleep_hrv: 77, hrv_weekly_avg: 74, hrv_status: "balanced", hrv_balanced_low: 61, hrv_balanced_high: 88.4, hrv_5min_high: 120, resting_hr: 50, body_battery_max: 90, weight_kg: 82.2, vo2_max: 50.04,
       conditions: ["x"], medications: ["y"], notes: "private", raw: { anything: true }, stress_avg: 30, spo2_avg: 97, intraday: [1, 2, 3], fit: ["fit/123.fit"], activities: [act("lap_swimming", 1097, 1500), "junk", { no: "type" }] }))!;
-    expect(c).toEqual({ day: "2026-12-08", sleep_h: 7.43, sleep_score: 81, hrv: 77, hrv_week: 74, hrv_status: "BALANCED", hrv_low: 61, hrv_high: 88, rhr: 43, bb_max: 90, weight_kg: 107.2, vo2: 53.3,
+    expect(c).toEqual({ day: "2026-12-08", sleep_h: 7.43, sleep_score: 81, hrv: 77, hrv_week: 74, hrv_status: "BALANCED", hrv_low: 61, hrv_high: 88, rhr: 50, bb_max: 90, weight_kg: 82.2, vo2: 50,
       activities: [{ type: "lap_swimming", name: "lap_swimming", start: "2026-12-08 06:20:00", dist_m: 1097, dur_s: 1560, moving_s: 1500, avg_hr: 140, load: 56 }] });
     expect(JSON.stringify(c)).not.toMatch(/private|conditions|medications|intraday|secret|calories|spo2|stress|fit\/|5min/);
     expect(compactDay("not-a-day", {})).toBeNull();
@@ -60,7 +60,7 @@ describe("training", () => {
     expect(p.meta).toMatchObject({ id: "im-maryland-2027", written: "2026-12-07", race: { name: "IRONMAN Maryland", day: "2027-09-18" } });
     expect(p.meta!.rules!.morning).toMatchObject({ rest_if_two_nights_under_h: 6.5, ease_if_hrv_status: ["LOW", "UNBALANCED"] });
     expect(p.meta!.blocks.map((b) => b.block)).toEqual(["base1", "base2", "build1", "build2", "peak", "taper", "race"]);
-    expect(p.meta!.weight_targets_lb[0]).toEqual({ week: 1, monday: "2026-12-07", lb: 235 });
+    expect(p.meta!.weight_targets_lb[0]).toEqual({ week: 1, monday: "2026-12-07", lb: 180 });
     expect(p.weeks.map((w) => w.monday)).toEqual(["2026-12-07", "2026-12-14", "2026-12-21", "2026-12-28", "2027-01-04"]);
     expect(p.templates.map((t) => t.name)).toEqual(["Lift A", "Lift B"]);
     expect(p.sessions.find((x) => x.source === "im27:2026-12-19:brick")).toMatchObject({ week: 2, block: "base1", key: true, intensity: "steady" });
@@ -198,8 +198,8 @@ describe("training", () => {
 
   test("season rows equal the plan's weeks[] for planned totals", () => {
     const { d, plans } = seasonDir(), log = new TrainingLog(d), weeks = season().weeks as Array<{ week: number; monday: string; block: string; recovery: boolean; swim_yd: number; bike_min: number; run_mi: number; lifts: number; endurance_h: number; lift_h: number; long_ride_min: number; long_run_mi: number }>;
-    log.add(entryOf(checkEntry({ kind: "weight", lb: 236, date: "2026-12-08" }, "2026-12-14")), "iphone");
-    const health: HealthFile = { pushed_at: "2026-12-14T12:00:00Z", days: [compactDay("2026-12-09", day("2026-12-09", { weight_kg: 106.6 }))!] };
+    log.add(entryOf(checkEntry({ kind: "weight", lb: 181, date: "2026-12-08" }, "2026-12-14")), "iphone");
+    const health: HealthFile = { pushed_at: "2026-12-14T12:00:00Z", days: [compactDay("2026-12-09", day("2026-12-09", { weight_kg: 81.65 }))!] };
     const s = seasonView(readPlan(plans), health, log, "2026-12-07");
     expect(s.rows.map((r) => [r.week, r.monday, r.block, r.recovery])).toEqual(weeks.map((w) => [w.week, w.monday, w.block, w.recovery]));
     // Weeks 2 to 5: the sessions add up to the plan's own numbers exactly.
@@ -209,9 +209,9 @@ describe("training", () => {
     expect(s.rows[0]!.plan).toMatchObject({ swim_yd: 3500, bike_min: 240, run_mi: 16.5, lifts: 2, endurance_h: 7.9, lift_h: 2.5 });
     expect(s.rows.map((r) => r.planned.hours.total)).toEqual(weeks.map((w) => Math.round((w.endurance_h + w.lift_h) * 10) / 10));
     expect(s.rows.map((r) => [r.long_ride.planned_min, r.long_run.planned_mi])).toEqual(weeks.map((w) => [w.long_ride_min, w.long_run_mi]));
-    // The weight target against the week's average: one typed (236), one from Garmin (106.6 kg = 235.0 lb).
-    expect(s.rows[0]!.weight).toEqual({ target_lb: 235, avg_lb: 235.5, days: 2 });
-    expect(s.rows[1]!.weight).toEqual({ target_lb: 234.5, avg_lb: null, days: 0 });
+    // The weight target against the week's average: one typed (181), one from the watch (81.65 kg = 180.0 lb).
+    expect(s.rows[0]!.weight).toEqual({ target_lb: 180, avg_lb: 180.5, days: 2 });
+    expect(s.rows[1]!.weight).toEqual({ target_lb: 179.5, avg_lb: null, days: 0 });
     // Blocks come from the plan's meta: base1 is weeks 1 to 4, and its planned totals are those four weeks.
     expect(s.blocks.map((b) => b.block)).toEqual(["base1", "base2", "build1", "build2", "peak", "taper", "race"]);
     expect(s.blocks[0]).toMatchObject({ weeks: [1, 4], current: true, planned: { swim_yd: 3500 + 3800 + 3000 + 2400, lifts: 8 } });
@@ -248,7 +248,7 @@ describe("training", () => {
     const { d, plans } = seasonDir();
     const v = trainingView("2026-12-09", readPlan(plans), null, new TrainingLog(d), NOW, "2026-12-07");
     expect(v.race).toEqual({ name: "IRONMAN Maryland", day: "2027-09-18", days_to_go: 285 });
-    expect(v.week).toMatchObject({ monday: "2026-12-07", number: 1, block: "base1", recovery: false, weight_target_lb: 235, plan: { week: 1, long_ride_min: 90 } });
+    expect(v.week).toMatchObject({ monday: "2026-12-07", number: 1, block: "base1", recovery: false, weight_target_lb: 180, plan: { week: 1, long_ride_min: 90 } });
     expect(v.week.sessions).toHaveLength(12);
     // Week 1's sessions came from the calendar and carry no week or block of their own; the week's facts above supply them.
     expect(v.week.sessions[10]).toMatchObject({ sport: "brick", key: false, intensity: null, week: null, block: null, state: "planned" });
@@ -262,9 +262,9 @@ describe("training", () => {
 
   test("log and remove: a weight and a lift are kept, a removed entry leaves the day and stays in the file (ISC-119, ISC-120)", () => {
     const d = dir(); let log = new TrainingLog(d);
-    const w = checkEntry({ kind: "weight", lb: 236.44 }, "2026-12-08"), l = checkEntry({ kind: "lift", exercise: "  Bench   press ", lb: 225, reps: 5, sets: 3, date: "2026-12-07" }, "2026-12-08");
-    expect(w).toEqual({ ok: true, entry: { kind: "weight", date: "2026-12-08", lb: 236.4 } });
-    expect(l).toEqual({ ok: true, entry: { kind: "lift", date: "2026-12-07", exercise: "Bench press", lb: 225, reps: 5, sets: 3 } });
+    const w = checkEntry({ kind: "weight", lb: 181.44 }, "2026-12-08"), l = checkEntry({ kind: "lift", exercise: "  Bench   press ", lb: 170, reps: 5, sets: 3, date: "2026-12-07" }, "2026-12-08");
+    expect(w).toEqual({ ok: true, entry: { kind: "weight", date: "2026-12-08", lb: 181.4 } });
+    expect(l).toEqual({ ok: true, entry: { kind: "lift", date: "2026-12-07", exercise: "Bench press", lb: 170, reps: 5, sets: 3 } });
     const a = log.add(entryOf(w), "iphone"), b = log.add(entryOf(l), "iphone");
     expect(log.between("2026-12-07", "2026-12-08").map((e) => e.id)).toEqual([a.id, b.id]);
     expect(actualTotals([], log.between("2026-12-07", "2026-12-13")).lifts).toBe(1);
@@ -272,10 +272,10 @@ describe("training", () => {
     expect(log.remove(b.id, "mac")).toBe(false);
     log = new TrainingLog(d); // a restart reads the same file
     expect(log.between("2026-12-01", "2026-12-31").map((e) => e.id)).toEqual([a.id]);
-    expect(log.weights()).toEqual([{ date: "2026-12-08", lb: 236.4 }]);
+    expect(log.weights()).toEqual([{ date: "2026-12-08", lb: 181.4 }]);
     const rows = readFileSync(join(d, "training.jsonl"), "utf8").trim().split("\n").map((r) => JSON.parse(r).ev);
     expect(rows).toEqual(["add", "add", "remove"]);
-    for (const bad of [{ kind: "weight", lb: 20 }, { kind: "weight", lb: "236" }, { kind: "lift", exercise: "", lb: 1, reps: 1, sets: 1 }, { kind: "lift", exercise: "x", lb: 100, reps: 2.5, sets: 1 }, { kind: "weight", lb: 230, date: "2027-01-01" }, { kind: "run" }, {}]) expect(checkEntry(bad, "2026-12-08").ok).toBe(false);
+    for (const bad of [{ kind: "weight", lb: 20 }, { kind: "weight", lb: "181" }, { kind: "lift", exercise: "", lb: 1, reps: 1, sets: 1 }, { kind: "lift", exercise: "x", lb: 100, reps: 2.5, sets: 1 }, { kind: "weight", lb: 175, date: "2027-01-01" }, { kind: "run" }, {}]) expect(checkEntry(bad, "2026-12-08").ok).toBe(false);
   });
 
   test("morning: go, ease and rest follow the plan's stop rules, and the card says what is planned (ISC-125)", () => {
@@ -395,7 +395,7 @@ describe("training through the door", () => {
     const t = door();
     const empty = await (await t.call("/training?date=2026-12-08")).json();
     expect(empty).toMatchObject({ date: "2026-12-08", sessions: [], last_night: null, has_plan: false, health_age_s: null, call: { call: "nodata" }, plan_files: [], plan_skipped: [] });
-    expect((await t.post("/training/log", { kind: "weight", lb: 236, date: "2026-11-20", device: "iphone" })).status).toBe(200);
+    expect((await t.post("/training/log", { kind: "weight", lb: 181, date: "2026-11-20", device: "iphone" })).status).toBe(200);
     const after = await (await t.post("/training/log", { kind: "lift", exercise: "Squat", lb: 185, reps: 5, sets: 3, date: "2026-11-20", device: "iphone" })).json();
     expect(after.logged.map((e: { kind: string }) => e.kind)).toEqual(["weight", "lift"]);
     const other = await (await t.call("/training?date=2026-11-20")).json();
@@ -462,7 +462,7 @@ describe("training through the door", () => {
       await ok(t.call("/training?date=2026-12-08"));
       await ok(t.call("/training/season"));
       await ok(t.post("/training/health", { days: [day("2026-12-08", { sleep_duration_h: 7, activities: [act("lap_swimming", 1097.28, 1500)] })] }));
-      const w = await ok(t.post("/training/log", { kind: "weight", lb: 236, date: "2026-12-08" }));
+      const w = await ok(t.post("/training/log", { kind: "weight", lb: 181, date: "2026-12-08" }));
       await ok(t.post("/training/log", { kind: "activity", sport: "run", minutes: 30, miles: 3, date: "2026-12-08" }));
       await ok(t.post("/training/session", { source: "am", rev: 1, op: "mark", mark: "done" }));
       await ok(t.post("/training/session", { source: "am", rev: 2, op: "note", text: "Lane 4" }));
@@ -499,12 +499,12 @@ describe("training through the door", () => {
   });
   test("stored readings survive a read: sleep, HRV, resting HR, VO2 max and each activity's start, distance, duration and load (P1)", async () => {
     const t = door();
-    const raw = { day: "2026-12-08", metrics: { sleep_duration_h: 7.4, garmin_sleep_score: 82, avg_sleep_hrv: 70, hrv_weekly_avg: 72, hrv_status: "BALANCED", resting_hr: 50, body_battery_max: 88, weight_kg: 104, vo2_max: 50,
+    const raw = { day: "2026-12-08", metrics: { sleep_duration_h: 7.4, garmin_sleep_score: 82, avg_sleep_hrv: 70, hrv_weekly_avg: 72, hrv_status: "BALANCED", resting_hr: 50, body_battery_max: 88, weight_kg: 79, vo2_max: 50,
       activities: [{ type: "running", name: "Morning run", start_local: "2026-12-08 06:00:00", distance_m: 8000, duration_s: 2700, moving_s: 2650, avg_hr: 150, training_load: 80 }] } };
     expect(await (await t.post("/training/health", { days: [raw] })).json()).toEqual({ days: 1, kept: 1 });
     const back = readHealth(join(t.d, "health.json"))!.days[0]!;
     expect(back).toEqual(compactDay("2026-12-08", raw)!);
-    expect(back).toMatchObject({ sleep_h: 7.4, sleep_score: 82, hrv: 70, hrv_week: 72, rhr: 50, bb_max: 88, vo2: 50, weight_kg: 104 });
+    expect(back).toMatchObject({ sleep_h: 7.4, sleep_score: 82, hrv: 70, hrv_week: 72, rhr: 50, bb_max: 88, vo2: 50, weight_kg: 79 });
     expect(back.activities[0]).toMatchObject({ start: "2026-12-08 06:00:00", dist_m: 8000, dur_s: 2700, moving_s: 2650, avg_hr: 150, load: 80 });
     // And through the view: last night's numbers show, and the run counts in the week.
     const v = await (await t.call("/training?date=2026-12-08")).json();

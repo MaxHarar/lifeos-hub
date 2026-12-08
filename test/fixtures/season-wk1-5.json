@@ -126,207 +126,207 @@
       {
         "week": 1,
         "monday": "2026-12-07",
-        "lb": 235
+        "lb": 180
       },
       {
         "week": 2,
         "monday": "2026-12-14",
-        "lb": 234.5
+        "lb": 179.5
       },
       {
         "week": 3,
         "monday": "2026-12-21",
-        "lb": 234
+        "lb": 179
       },
       {
         "week": 4,
         "monday": "2026-12-28",
-        "lb": 233.5
+        "lb": 178.5
       },
       {
         "week": 5,
         "monday": "2027-01-04",
-        "lb": 233
+        "lb": 178
       },
       {
         "week": 6,
         "monday": "2027-01-11",
-        "lb": 232.5
+        "lb": 177.5
       },
       {
         "week": 7,
         "monday": "2027-01-18",
-        "lb": 232
+        "lb": 177
       },
       {
         "week": 8,
         "monday": "2027-01-25",
-        "lb": 231.5
+        "lb": 176.5
       },
       {
         "week": 9,
         "monday": "2027-02-01",
-        "lb": 231
+        "lb": 176
       },
       {
         "week": 10,
         "monday": "2027-02-08",
-        "lb": 230.5
+        "lb": 175.5
       },
       {
         "week": 11,
         "monday": "2027-02-15",
-        "lb": 230
+        "lb": 175
       },
       {
         "week": 12,
         "monday": "2027-02-22",
-        "lb": 229.5
+        "lb": 174.5
       },
       {
         "week": 13,
         "monday": "2027-03-01",
-        "lb": 229
+        "lb": 174
       },
       {
         "week": 14,
         "monday": "2027-03-08",
-        "lb": 228.5
+        "lb": 173.5
       },
       {
         "week": 15,
         "monday": "2027-03-15",
-        "lb": 228
+        "lb": 173
       },
       {
         "week": 16,
         "monday": "2027-03-22",
-        "lb": 227
+        "lb": 172
       },
       {
         "week": 17,
         "monday": "2027-03-29",
-        "lb": 226.5
+        "lb": 171.5
       },
       {
         "week": 18,
         "monday": "2027-04-05",
-        "lb": 226
+        "lb": 171
       },
       {
         "week": 19,
         "monday": "2027-04-12",
-        "lb": 225.5
+        "lb": 170.5
       },
       {
         "week": 20,
         "monday": "2027-04-19",
-        "lb": 225
+        "lb": 170
       },
       {
         "week": 21,
         "monday": "2027-04-26",
-        "lb": 224.5
+        "lb": 169.5
       },
       {
         "week": 22,
         "monday": "2027-05-03",
-        "lb": 224
+        "lb": 169
       },
       {
         "week": 23,
         "monday": "2027-05-10",
-        "lb": 223.5
+        "lb": 168.5
       },
       {
         "week": 24,
         "monday": "2027-05-17",
-        "lb": 223
+        "lb": 168
       },
       {
         "week": 25,
         "monday": "2027-05-24",
-        "lb": 222.5
+        "lb": 167.5
       },
       {
         "week": 26,
         "monday": "2027-05-31",
-        "lb": 222
+        "lb": 167
       },
       {
         "week": 27,
         "monday": "2027-06-07",
-        "lb": 221.5
+        "lb": 166.5
       },
       {
         "week": 28,
         "monday": "2027-06-14",
-        "lb": 221
+        "lb": 166
       },
       {
         "week": 29,
         "monday": "2027-06-21",
-        "lb": 220.5
+        "lb": 165.5
       },
       {
         "week": 30,
         "monday": "2027-06-28",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 31,
         "monday": "2027-07-05",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 32,
         "monday": "2027-07-12",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 33,
         "monday": "2027-07-19",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 34,
         "monday": "2027-07-26",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 35,
         "monday": "2027-08-02",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 36,
         "monday": "2027-08-09",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 37,
         "monday": "2027-08-16",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 38,
         "monday": "2027-08-23",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 39,
         "monday": "2027-08-30",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 40,
         "monday": "2027-09-06",
-        "lb": 220
+        "lb": 165
       },
       {
         "week": 41,
         "monday": "2027-09-13",
-        "lb": 220
+        "lb": 165
       }
     ]
   },
@@ -524,7 +524,7 @@
         "yards": null,
         "minutes": 60
       },
-      "detail": "10 min easy, then 3x8 min steady (short sentences only) with 4 min easy between, easy to finish.\nHR: steady blocks 135 to 145 bpm; build into it over the first 2 minutes, do not chase the number early. Easy parts under 125.\nCeiling: past 150 back off, that is threshold.\nBased on Garmin max HR 195 and run threshold 171; bike HR runs about 5 to 10 beats lower than run for the same effort.",
+      "detail": "10 min easy, then 3x8 min steady (short sentences only) with 4 min easy between, easy to finish.\nHR: steady blocks 135 to 145 bpm; build into it over the first 2 minutes, do not chase the number early. Easy parts under 125.\nCeiling: past 150 back off, that is threshold.\nBased on a max HR of 190 and a run threshold of 165; bike HR runs about 5 to 10 beats lower than run for the same effort.",
       "template": null
     },
     {

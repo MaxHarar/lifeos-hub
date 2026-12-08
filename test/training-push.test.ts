@@ -26,7 +26,7 @@ function garminDay(d: string, over: Record<string, unknown> = {}) {
     schema: 1, source: "garmin", fetched_at: `${d}T11:02:00.000Z`,
     metrics: {
       sleep_duration_h: 7.43, garmin_sleep_score: 81, avg_sleep_hrv: 66, hrv_weekly_avg: 70, hrv_status: "BALANCED", hrv_balanced_low: 61, hrv_balanced_high: 84, hrv_5min_high: 120,
-      resting_hr: 44, body_battery_max: 91, weight_kg: 106.6, vo2_max: 53, steps: 12000, spo2_avg: 96, stress_avg: 22, respiration_avg: 14, body_fat_pct: 21.5,
+      resting_hr: 50, body_battery_max: 91, weight_kg: 81.65, vo2_max: 50, steps: 12000, spo2_avg: 96, stress_avg: 22, respiration_avg: 14, body_fat_pct: 20,
       conditions: ["private condition"], medications: ["private medication"], notes: "private note", intraday: { hr: [[1, 60]] }, fit: ["fit/19431484412.fit"],
       raw: { sleep: { secret: true }, hrv: { secret: true } },
       activities: [{ id: 19431484412, name: "Morning Run", type: "running", start_local: `${d} 06:10:00`, distance_m: 8046.7, duration_s: 2700, moving_s: 2650, avg_hr: 148, max_hr: 171, calories: 610, training_load: 81.4, avg_power: 300, lactate_threshold_bpm: 170, fit_file: "fit/19431484412.fit" }],
@@ -74,7 +74,7 @@ describe("training push (step 6)", () => {
     expect(Object.keys(payloadOf(none)).sort()).toEqual(["compact", "days"]);
     // The readings themselves arrive whole: the same cut the door makes.
     expect(body.days[0]).toEqual(compactDay("2026-12-06", garminDay("2026-12-06"))!);
-    expect(body.days[0]).toMatchObject({ sleep_h: 7.43, hrv: 66, hrv_low: 61, hrv_high: 84, rhr: 44, vo2: 53, activities: [{ type: "running", dist_m: 8047, load: 81 }] });
+    expect(body.days[0]).toMatchObject({ sleep_h: 7.43, hrv: 66, hrv_low: 61, hrv_high: 84, rhr: 50, vo2: 50, activities: [{ type: "running", dist_m: 8047, load: 81 }] });
   });
 
   test("an unreadable day is skipped and named; the rest still go", () => {
@@ -140,7 +140,7 @@ describe("training push (step 6)", () => {
     expect(readFileSync(join(t.d, "health.json"), "utf8")).not.toMatch(/private|secret|fit\//);
     // The view reads them back: last night and the age of the data (ISC-121).
     const v = await (await t.f(`${t.hub}/training?date=2026-12-07`)).json();
-    expect(v.last_night).toMatchObject({ sleep_h: 7.43, hrv: 66, rhr: 44 });
+    expect(v.last_night).toMatchObject({ sleep_h: 7.43, hrv: 66, rhr: 50 });
     expect(v.health_age_s).toBeLessThan(60);
     t.dr.close();
   });

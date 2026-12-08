@@ -576,7 +576,7 @@ describe("the Training task (ISC-117, 118, 119, 121, 123, 124)", () => {
       activities: [{ type: "lap_swimming", name: opts.evil ? EVIL : "Pool swim", start_local: "2026-12-08 06:20:00", distance_m: 1097.28, duration_s: 1560, moving_s: 1500, avg_hr: 132 }] })!] };
     const log = new D.TrainingLog(logDir);
     log.add({ kind: "lift", date: "2026-12-08", exercise: opts.evil ? EVIL : "Squat", lb: 185, reps: 5, sets: 3 }, "test");
-    log.add({ kind: "weight", date: "2026-12-08", lb: 236.4 }, "test");
+    log.add({ kind: "weight", date: "2026-12-08", lb: 181.4 }, "test");
     const v = D.trainingView("2026-12-08", D.readPlan(plans), health, log, new Date("2026-12-08T11:12:00Z"), "2026-12-08");
     return { door: v, app: T.asTraining(JSON.parse(JSON.stringify(v))) };
   };
@@ -730,7 +730,7 @@ describe("the Training task (ISC-117, 118, 119, 121, 123, 124)", () => {
     const ok = (kind: T.LogKind, raw: Record<string, string>) => { const r = T.logBody(kind, raw); if (!r.ok) throw new Error(r.why); return r.body; };
     const cases: Array<[T.LogKind, Record<string, string>]> = [
       ["swim", { yards: "1,500", minutes: "32" }], ["bike", { miles: "18.5", minutes: "60" }], ["run", { miles: "", minutes: "30" }],
-      ["lift", { exercise: "  Back   squat ", lb: "185", reps: "5", sets: "3" }], ["weight", { lb: "236.4" }],
+      ["lift", { exercise: "  Back   squat ", lb: "185", reps: "5", sets: "3" }], ["weight", { lb: "181.4" }],
     ];
     for (const [kind, raw] of cases) {
       const body = ok(kind, raw);
@@ -755,7 +755,7 @@ describe("the Training task (ISC-117, 118, 119, 121, 123, 124)", () => {
 
   test("ISC-119 a logged entry as one line, and a hand swim Garmin also recorded says so", () => {
     const { app } = doorDay();
-    expect(app.logged.map(T.entryLine)).toEqual(["Squat · 185 lb × 5 × 3", "Weight · 236.4 lb"]);
+    expect(app.logged.map(T.entryLine)).toEqual(["Squat · 185 lb × 5 × 3", "Weight · 181.4 lb"]);
     expect(T.entryLine({ id: 3, date: "d", duplicate: true, kind: "activity", sport: "swim", minutes: 25, miles: null, yards: 1200 })).toBe("Swim · 1,200 yd · 25 min · Garmin has it");
     expect(T.entryLine({ id: 4, date: "d", duplicate: false, kind: "activity", sport: "bike", minutes: 75, miles: 18.5, yards: null })).toBe("Ride · 18.5 mi · 1 h 15 min");
   });
@@ -770,7 +770,7 @@ describe("the Training task (ISC-117, 118, 119, 121, 123, 124)", () => {
     expect(T.ageLine(app).text).toBe("No Garmin data on the hub yet.");
     expect(T.callHead(app.call.call)).toBe("No reading yet.");
     // The hand log is the same whether or not there is a plan.
-    expect(T.logBody("weight", { lb: "236" }).ok).toBe(true);
+    expect(T.logBody("weight", { lb: "181" }).ok).toBe(true);
   });
 
   test("ISC-123 hostile text from the plan, Garmin and the log stays the same characters, never markup", () => {
