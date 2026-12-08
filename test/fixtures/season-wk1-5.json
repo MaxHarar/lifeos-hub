@@ -1,0 +1,1471 @@
+{
+  "meta": {
+    "id": "im-maryland-2027",
+    "status": "draft for Max's approval: not on the calendar, not sent anywhere",
+    "written": "2026-12-07",
+    "race": {
+      "name": "IRONMAN Maryland",
+      "day": "2027-09-18",
+      "place": "Cambridge, MD (verify in the athlete guide)",
+      "legs": {
+        "swim_yd": 4224,
+        "bike_mi": 112,
+        "run_mi": 26.2
+      },
+      "finish_goal": null
+    },
+    "first_week_unchanged_from": "HEALTH/TRAINING/plan-2026-12-07.json",
+    "blocks": [
+      {
+        "name": "Base 1: learn to swim and ride",
+        "block": "base1",
+        "start": "2026-12-07",
+        "end": "2027-01-03",
+        "weeks": [
+          1,
+          4
+        ],
+        "recovery_weeks": [
+          4
+        ]
+      },
+      {
+        "name": "Base 2: aerobic volume, indoors",
+        "block": "base2",
+        "start": "2027-01-04",
+        "end": "2027-03-28",
+        "weeks": [
+          5,
+          16
+        ],
+        "recovery_weeks": [
+          8,
+          12,
+          16
+        ]
+      },
+      {
+        "name": "Build 1: outdoors, IM effort appears",
+        "block": "build1",
+        "start": "2027-03-29",
+        "end": "2027-05-23",
+        "weeks": [
+          17,
+          24
+        ],
+        "recovery_weeks": [
+          20,
+          24
+        ]
+      },
+      {
+        "name": "Build 2: open water, race specificity",
+        "block": "build2",
+        "start": "2027-05-24",
+        "end": "2027-07-18",
+        "weeks": [
+          25,
+          32
+        ],
+        "recovery_weeks": [
+          28,
+          32
+        ]
+      },
+      {
+        "name": "Peak: longest sessions",
+        "block": "peak",
+        "start": "2027-07-19",
+        "end": "2027-08-29",
+        "weeks": [
+          33,
+          38
+        ],
+        "recovery_weeks": [
+          36
+        ]
+      },
+      {
+        "name": "Taper",
+        "block": "taper",
+        "start": "2027-08-30",
+        "end": "2027-09-12",
+        "weeks": [
+          39,
+          40
+        ],
+        "recovery_weeks": []
+      },
+      {
+        "name": "Race week",
+        "block": "race",
+        "start": "2027-09-13",
+        "end": "2027-09-18",
+        "weeks": [
+          41,
+          41
+        ],
+        "recovery_weeks": []
+      }
+    ],
+    "rules": {
+      "morning": {
+        "rest_if_two_nights_under_h": 6.5,
+        "ease_if_hrv_status": [
+          "LOW",
+          "UNBALANCED"
+        ],
+        "ease_means": "any quality session becomes easy at the same duration; a long session is cut by a third"
+      },
+      "run_ramp": "a week's run miles never exceed the highest of the previous four weeks by more than 3 mi; the peak (35 mi) stays under his 12-week pre-marathon average (about 37 mi)",
+      "pain": "pain that changes the stride ends the run; the next run becomes an easy ride until two pain-free days; pain three days running goes to a doctor or physio",
+      "missed": "a missed session is not made up; a missed key session moves to the next free slot that week only if it does not create back-to-back hard days",
+      "heat": "from June, long sessions start before 08:00 where possible; add sodium per the sweat test"
+    },
+    "weight_targets_lb": [
+      {
+        "week": 1,
+        "monday": "2026-12-07",
+        "lb": 235
+      },
+      {
+        "week": 2,
+        "monday": "2026-12-14",
+        "lb": 234.5
+      },
+      {
+        "week": 3,
+        "monday": "2026-12-21",
+        "lb": 234
+      },
+      {
+        "week": 4,
+        "monday": "2026-12-28",
+        "lb": 233.5
+      },
+      {
+        "week": 5,
+        "monday": "2027-01-04",
+        "lb": 233
+      },
+      {
+        "week": 6,
+        "monday": "2027-01-11",
+        "lb": 232.5
+      },
+      {
+        "week": 7,
+        "monday": "2027-01-18",
+        "lb": 232
+      },
+      {
+        "week": 8,
+        "monday": "2027-01-25",
+        "lb": 231.5
+      },
+      {
+        "week": 9,
+        "monday": "2027-02-01",
+        "lb": 231
+      },
+      {
+        "week": 10,
+        "monday": "2027-02-08",
+        "lb": 230.5
+      },
+      {
+        "week": 11,
+        "monday": "2027-02-15",
+        "lb": 230
+      },
+      {
+        "week": 12,
+        "monday": "2027-02-22",
+        "lb": 229.5
+      },
+      {
+        "week": 13,
+        "monday": "2027-03-01",
+        "lb": 229
+      },
+      {
+        "week": 14,
+        "monday": "2027-03-08",
+        "lb": 228.5
+      },
+      {
+        "week": 15,
+        "monday": "2027-03-15",
+        "lb": 228
+      },
+      {
+        "week": 16,
+        "monday": "2027-03-22",
+        "lb": 227
+      },
+      {
+        "week": 17,
+        "monday": "2027-03-29",
+        "lb": 226.5
+      },
+      {
+        "week": 18,
+        "monday": "2027-04-05",
+        "lb": 226
+      },
+      {
+        "week": 19,
+        "monday": "2027-04-12",
+        "lb": 225.5
+      },
+      {
+        "week": 20,
+        "monday": "2027-04-19",
+        "lb": 225
+      },
+      {
+        "week": 21,
+        "monday": "2027-04-26",
+        "lb": 224.5
+      },
+      {
+        "week": 22,
+        "monday": "2027-05-03",
+        "lb": 224
+      },
+      {
+        "week": 23,
+        "monday": "2027-05-10",
+        "lb": 223.5
+      },
+      {
+        "week": 24,
+        "monday": "2027-05-17",
+        "lb": 223
+      },
+      {
+        "week": 25,
+        "monday": "2027-05-24",
+        "lb": 222.5
+      },
+      {
+        "week": 26,
+        "monday": "2027-05-31",
+        "lb": 222
+      },
+      {
+        "week": 27,
+        "monday": "2027-06-07",
+        "lb": 221.5
+      },
+      {
+        "week": 28,
+        "monday": "2027-06-14",
+        "lb": 221
+      },
+      {
+        "week": 29,
+        "monday": "2027-06-21",
+        "lb": 220.5
+      },
+      {
+        "week": 30,
+        "monday": "2027-06-28",
+        "lb": 220
+      },
+      {
+        "week": 31,
+        "monday": "2027-07-05",
+        "lb": 220
+      },
+      {
+        "week": 32,
+        "monday": "2027-07-12",
+        "lb": 220
+      },
+      {
+        "week": 33,
+        "monday": "2027-07-19",
+        "lb": 220
+      },
+      {
+        "week": 34,
+        "monday": "2027-07-26",
+        "lb": 220
+      },
+      {
+        "week": 35,
+        "monday": "2027-08-02",
+        "lb": 220
+      },
+      {
+        "week": 36,
+        "monday": "2027-08-09",
+        "lb": 220
+      },
+      {
+        "week": 37,
+        "monday": "2027-08-16",
+        "lb": 220
+      },
+      {
+        "week": 38,
+        "monday": "2027-08-23",
+        "lb": 220
+      },
+      {
+        "week": 39,
+        "monday": "2027-08-30",
+        "lb": 220
+      },
+      {
+        "week": 40,
+        "monday": "2027-09-06",
+        "lb": 220
+      },
+      {
+        "week": 41,
+        "monday": "2027-09-13",
+        "lb": 220
+      }
+    ]
+  },
+  "templates": [
+    {
+      "name": "Lift A",
+      "note": "Add 5 lb if last week's sets were clean.",
+      "items": [
+        {
+          "name": "Squat",
+          "measure": "reps",
+          "sets": 3,
+          "reps": 5,
+          "secs": null
+        },
+        {
+          "name": "Bench press",
+          "measure": "reps",
+          "sets": 3,
+          "reps": 5,
+          "secs": null
+        },
+        {
+          "name": "Pull-up",
+          "measure": "reps",
+          "sets": 4,
+          "reps": null,
+          "secs": null
+        },
+        {
+          "name": "Barbell row",
+          "measure": "reps",
+          "sets": 3,
+          "reps": 8,
+          "secs": null
+        },
+        {
+          "name": "Plank",
+          "measure": "secs",
+          "sets": 3,
+          "reps": null,
+          "secs": 45
+        }
+      ]
+    },
+    {
+      "name": "Lift B",
+      "note": "",
+      "items": [
+        {
+          "name": "Deadlift",
+          "measure": "reps",
+          "sets": 3,
+          "reps": 5,
+          "secs": null
+        },
+        {
+          "name": "Overhead press",
+          "measure": "reps",
+          "sets": 3,
+          "reps": 5,
+          "secs": null
+        },
+        {
+          "name": "Dip",
+          "measure": "reps",
+          "sets": 3,
+          "reps": null,
+          "secs": null
+        },
+        {
+          "name": "Split squat",
+          "measure": "reps",
+          "sets": 3,
+          "reps": 8,
+          "secs": null
+        },
+        {
+          "name": "Hanging knee raise",
+          "measure": "reps",
+          "sets": 3,
+          "reps": 10,
+          "secs": null
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "source": "gcal:fixture01",
+      "day": "2026-12-07",
+      "start": "06:15",
+      "sport": "lift",
+      "title": "Lift A",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 75
+      },
+      "detail": "Squat 3x5, bench 3x5, pull-ups 4 sets, barbell row 3x8, plank 3x45s. Add 5 lb if last week's sets were clean.",
+      "template": "Lift A"
+    },
+    {
+      "source": "gcal:fixture02",
+      "day": "2026-12-07",
+      "start": "18:30",
+      "sport": "run",
+      "title": "Run 3 mi easy",
+      "plan": {
+        "miles": 3,
+        "yards": null,
+        "minutes": 30
+      },
+      "detail": "",
+      "template": null
+    },
+    {
+      "source": "gcal:fixture03",
+      "day": "2026-12-08",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim 3: 1,200 yd with a timed 400",
+      "plan": {
+        "miles": null,
+        "yards": 1200,
+        "minutes": null
+      },
+      "detail": "200 easy.\n400 timed, even pace: write the time down.\n6x50 with 20s rest.\n4x50 easy with 15s rest.\n100 easy.\nFirst pool session of the block, so the timed 400 from Swim 1 moves here as the baseline.",
+      "template": null
+    },
+    {
+      "source": "gcal:fixture04",
+      "day": "2026-12-08",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 45 min easy",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 45
+      },
+      "detail": "",
+      "template": null
+    },
+    {
+      "source": "gcal:fixture05",
+      "day": "2026-12-09",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim 4: 1,400 yd",
+      "plan": {
+        "miles": null,
+        "yards": 1400,
+        "minutes": null
+      },
+      "detail": "300 easy.\n3x200 with 30s rest.\n6x50 with 20s rest.\n200 easy.",
+      "template": null
+    },
+    {
+      "source": "gcal:fixture06",
+      "day": "2026-12-09",
+      "start": "18:30",
+      "sport": "run",
+      "title": "Run 5 mi easy + 6 strides",
+      "plan": {
+        "miles": 5,
+        "yards": null,
+        "minutes": 50
+      },
+      "detail": "",
+      "template": null
+    },
+    {
+      "source": "gcal:fixture07",
+      "day": "2026-12-10",
+      "start": "06:15",
+      "sport": "lift",
+      "title": "Lift B",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 75
+      },
+      "detail": "Deadlift 3x5, overhead press 3x5, dips 3 sets, split squat 3x8 each leg, hanging knee raise 3x10.",
+      "template": "Lift B"
+    },
+    {
+      "source": "gcal:fixture08",
+      "day": "2026-12-10",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 60 min with 3 × 8 min steady",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "10 min easy, then 3x8 min steady (short sentences only) with 4 min easy between, easy to finish.\nHR: steady blocks 135 to 145 bpm; build into it over the first 2 minutes, do not chase the number early. Easy parts under 125.\nCeiling: past 150 back off, that is threshold.\nBased on Garmin max HR 195 and run threshold 171; bike HR runs about 5 to 10 beats lower than run for the same effort.",
+      "template": null
+    },
+    {
+      "source": "gcal:fixture09",
+      "day": "2026-12-11",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim 5: 900 yd technique",
+      "plan": {
+        "miles": null,
+        "yards": 900,
+        "minutes": null
+      },
+      "detail": "200 easy.\n8x50 as 25 drill, 25 swim, 20s rest.\n4x50 easy.\n100 easy.",
+      "template": null
+    },
+    {
+      "source": "gcal:fixture10",
+      "day": "2026-12-11",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 45 min easy",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 45
+      },
+      "detail": "",
+      "template": null
+    },
+    {
+      "source": "gcal:fixture11",
+      "day": "2026-12-12",
+      "start": "08:00",
+      "sport": "brick",
+      "title": "First brick: ride 90 min, then run 15 min off the bike",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 105
+      },
+      "detail": "Easy ride. 40 to 60 g carbs and a bottle per hour.\nShoes on and out the door within 5 minutes.\nRun easy.",
+      "template": null
+    },
+    {
+      "source": "gcal:fixture12",
+      "day": "2026-12-13",
+      "start": "08:00",
+      "sport": "run",
+      "title": "Long run 7 mi easy",
+      "plan": {
+        "miles": 7,
+        "yards": null,
+        "minutes": 70
+      },
+      "detail": "",
+      "template": null
+    },
+    {
+      "source": "im27:2026-12-14:lift",
+      "day": "2026-12-14",
+      "start": "06:15",
+      "sport": "lift",
+      "title": "Lift A",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 75
+      },
+      "detail": "Squat 3x5, bench 3x5, pull-ups 4 sets, barbell row 3x8, plank 3x45s. Add 5 lb if last week's sets were clean.",
+      "template": "Lift A",
+      "week": 2,
+      "block": "base1",
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-14:pm",
+      "day": "2026-12-14",
+      "start": "18:30",
+      "sport": "run",
+      "title": "Run 4 mi easy",
+      "plan": {
+        "miles": 4,
+        "yards": null,
+        "minutes": 40
+      },
+      "detail": "Easy and conversational, HR under 145.",
+      "template": null,
+      "week": 2,
+      "block": "base1",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2026-12-15:am",
+      "day": "2026-12-15",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim: 1,300 yd",
+      "plan": {
+        "miles": null,
+        "yards": 1300,
+        "minutes": null
+      },
+      "detail": "300 easy.\n8x100 with 20s rest, steady and even: same time on each.\n200 easy.",
+      "template": null,
+      "week": 2,
+      "block": "base1",
+      "key": false,
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-15:pm",
+      "day": "2026-12-15",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 1 h easy",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "Easy spin, HR under 125. Cadence 85 to 95. Indoors.",
+      "template": null,
+      "week": 2,
+      "block": "base1",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2026-12-16:am",
+      "day": "2026-12-16",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim: 1,500 yd, aerobic",
+      "plan": {
+        "miles": null,
+        "yards": 1500,
+        "minutes": null
+      },
+      "detail": "300 easy.\n3x300 with 30s rest; pull buoy on the last one.\n300 easy.",
+      "template": null,
+      "week": 2,
+      "block": "base1",
+      "key": false,
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-16:pm",
+      "day": "2026-12-16",
+      "start": "18:30",
+      "sport": "run",
+      "title": "Run 5 mi easy + 6 strides",
+      "plan": {
+        "miles": 5,
+        "yards": null,
+        "minutes": 50
+      },
+      "detail": "Easy, HR under 145. Six 20 s strides at the end, walk back.",
+      "template": null,
+      "week": 2,
+      "block": "base1",
+      "key": true,
+      "intensity": "quality"
+    },
+    {
+      "source": "im27:2026-12-17:lift",
+      "day": "2026-12-17",
+      "start": "06:15",
+      "sport": "lift",
+      "title": "Lift B",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 75
+      },
+      "detail": "Deadlift 3x5, overhead press 3x5, dips 3 sets, split squat 3x8 each leg, hanging knee raise 3x10.",
+      "template": "Lift B",
+      "week": 2,
+      "block": "base1",
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-17:pm",
+      "day": "2026-12-17",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 1 h 10 min with steady blocks",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 70
+      },
+      "detail": "10 min easy, then 3x10 min steady with 4 min easy between, easy to finish.\nHR: steady 135 to 145; past 150 back off.",
+      "template": null,
+      "week": 2,
+      "block": "base1",
+      "key": true,
+      "intensity": "quality"
+    },
+    {
+      "source": "im27:2026-12-18:am",
+      "day": "2026-12-18",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim: 1,000 yd technique",
+      "plan": {
+        "miles": null,
+        "yards": 1000,
+        "minutes": null
+      },
+      "detail": "200 easy.\n7x50 as 25 drill, 25 swim, 20s rest (catch-up, fingertip drag, 6-kick switch).\n4x50 build.\nRest easy.",
+      "template": null,
+      "week": 2,
+      "block": "base1",
+      "key": false,
+      "intensity": "technique"
+    },
+    {
+      "source": "im27:2026-12-19:brick",
+      "day": "2026-12-19",
+      "start": "08:00",
+      "sport": "brick",
+      "title": "Long ride 2 h, then run 15 min off the bike",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 135
+      },
+      "detail": "Indoors. Easy, HR under 135.\n40 to 60 g carbs and a bottle per hour.\nShoes on and out the door within 5 minutes. Run easy, short quick steps for the first 5 min.",
+      "template": null,
+      "week": 2,
+      "block": "base1",
+      "key": true,
+      "intensity": "steady",
+      "parts": [
+        {
+          "sport": "bike",
+          "minutes": 120,
+          "miles": null,
+          "yards": null
+        },
+        {
+          "sport": "run",
+          "minutes": 15,
+          "miles": 1.5,
+          "yards": null
+        }
+      ]
+    },
+    {
+      "source": "im27:2026-12-20:long",
+      "day": "2026-12-20",
+      "start": "08:00",
+      "sport": "run",
+      "title": "Long run 8 mi easy",
+      "plan": {
+        "miles": 8,
+        "yards": null,
+        "minutes": 80
+      },
+      "detail": "Easy, HR under 145.\nStop rule: pain that changes your stride ends the run; the next run becomes an easy ride until two pain-free days.",
+      "template": null,
+      "week": 2,
+      "block": "base1",
+      "key": false,
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-21:lift",
+      "day": "2026-12-21",
+      "start": "06:15",
+      "sport": "lift",
+      "title": "Lift A",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 75
+      },
+      "detail": "Squat 3x5, bench 3x5, pull-ups 4 sets, barbell row 3x8, plank 3x45s. Add 5 lb if last week's sets were clean.",
+      "template": "Lift A",
+      "week": 3,
+      "block": "base1",
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-21:pm",
+      "day": "2026-12-21",
+      "start": "18:30",
+      "sport": "run",
+      "title": "Run 4 mi easy",
+      "plan": {
+        "miles": 4,
+        "yards": null,
+        "minutes": 40
+      },
+      "detail": "Easy and conversational, HR under 145.",
+      "template": null,
+      "week": 3,
+      "block": "base1",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2026-12-22:am",
+      "day": "2026-12-22",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim: 1,400 yd",
+      "plan": {
+        "miles": null,
+        "yards": 1400,
+        "minutes": null
+      },
+      "detail": "300 easy.\n9x100 with 20s rest, steady and even: same time on each.\n200 easy.",
+      "template": null,
+      "week": 3,
+      "block": "base1",
+      "key": false,
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-22:pm",
+      "day": "2026-12-22",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 1 h easy",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "Easy spin, HR under 125. Cadence 85 to 95. Indoors.",
+      "template": null,
+      "week": 3,
+      "block": "base1",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2026-12-23:am",
+      "day": "2026-12-23",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim: 1,600 yd, aerobic",
+      "plan": {
+        "miles": null,
+        "yards": 1600,
+        "minutes": null
+      },
+      "detail": "300 easy.\n3x300 with 30s rest; pull buoy on the last one.\n400 easy.",
+      "template": null,
+      "week": 3,
+      "block": "base1",
+      "key": false,
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-23:pm",
+      "day": "2026-12-23",
+      "start": "18:30",
+      "sport": "run",
+      "title": "Run 6 mi easy + 6 strides",
+      "plan": {
+        "miles": 6,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "Easy, HR under 145. Six 20 s strides at the end, walk back.",
+      "template": null,
+      "week": 3,
+      "block": "base1",
+      "key": true,
+      "intensity": "quality"
+    },
+    {
+      "source": "im27:2026-12-24:lift",
+      "day": "2026-12-24",
+      "start": "06:15",
+      "sport": "lift",
+      "title": "Lift B",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 75
+      },
+      "detail": "Deadlift 3x5, overhead press 3x5, dips 3 sets, split squat 3x8 each leg, hanging knee raise 3x10.",
+      "template": "Lift B",
+      "week": 3,
+      "block": "base1",
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-24:pm",
+      "day": "2026-12-24",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 1 h 15 min with steady blocks",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 75
+      },
+      "detail": "10 min easy, then 3x10 min steady with 4 min easy between, easy to finish.\nHR: steady 135 to 145; past 150 back off.",
+      "template": null,
+      "week": 3,
+      "block": "base1",
+      "key": true,
+      "intensity": "quality"
+    },
+    {
+      "source": "im27:2026-12-26:brick",
+      "day": "2026-12-26",
+      "start": "08:00",
+      "sport": "brick",
+      "title": "Long ride 2 h, then run 20 min off the bike",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 140
+      },
+      "detail": "Indoors. Easy, HR under 135.\n40 to 60 g carbs and a bottle per hour.\nShoes on and out the door within 5 minutes. Run easy, short quick steps for the first 5 min.",
+      "template": null,
+      "week": 3,
+      "block": "base1",
+      "key": true,
+      "intensity": "steady",
+      "parts": [
+        {
+          "sport": "bike",
+          "minutes": 120,
+          "miles": null,
+          "yards": null
+        },
+        {
+          "sport": "run",
+          "minutes": 20,
+          "miles": 2,
+          "yards": null
+        }
+      ]
+    },
+    {
+      "source": "im27:2026-12-27:long",
+      "day": "2026-12-27",
+      "start": "08:00",
+      "sport": "run",
+      "title": "Long run 9 mi easy",
+      "plan": {
+        "miles": 9,
+        "yards": null,
+        "minutes": 90
+      },
+      "detail": "Easy, HR under 145.\nStop rule: pain that changes your stride ends the run; the next run becomes an easy ride until two pain-free days.",
+      "template": null,
+      "week": 3,
+      "block": "base1",
+      "key": false,
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-28:lift",
+      "day": "2026-12-28",
+      "start": "06:15",
+      "sport": "lift",
+      "title": "Lift A (light)",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "Squat 3x5, bench 3x5, pull-ups 4 sets, barbell row 3x8, plank 3x45s. Light: about 80% of last week's weights, no grinding.",
+      "template": "Lift A",
+      "week": 4,
+      "block": "base1",
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-28:pm",
+      "day": "2026-12-28",
+      "start": "18:30",
+      "sport": "run",
+      "title": "Run 3 mi easy",
+      "plan": {
+        "miles": 3,
+        "yards": null,
+        "minutes": 30
+      },
+      "detail": "Easy and conversational, HR under 145.",
+      "template": null,
+      "week": 4,
+      "block": "base1",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2026-12-29:am",
+      "day": "2026-12-29",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim: 1,200 yd, CSS test",
+      "plan": {
+        "miles": null,
+        "yards": 1200,
+        "minutes": null
+      },
+      "detail": "400 easy with 4x25 build.\n400 timed, hard and even: write the time down.\n200 easy.\n200 timed, hard: write the time down.\nRest easy to 1,200.\nCSS pace per 100 = (400 time minus 200 time) / 2. It sets the next block's interval pace.",
+      "template": null,
+      "week": 4,
+      "block": "base1",
+      "key": false,
+      "intensity": "test"
+    },
+    {
+      "source": "im27:2026-12-29:pm",
+      "day": "2026-12-29",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 45 min easy",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 45
+      },
+      "detail": "Easy spin, HR under 125. Cadence 85 to 95. Indoors.",
+      "template": null,
+      "week": 4,
+      "block": "base1",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2026-12-30:am",
+      "day": "2026-12-30",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim: 1,200 yd, aerobic",
+      "plan": {
+        "miles": null,
+        "yards": 1200,
+        "minutes": null
+      },
+      "detail": "300 easy.\n2x300 with 30s rest; pull buoy on the last one.\n300 easy.",
+      "template": null,
+      "week": 4,
+      "block": "base1",
+      "key": false,
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-30:pm",
+      "day": "2026-12-30",
+      "start": "18:30",
+      "sport": "run",
+      "title": "Run 4 mi easy + 4 strides",
+      "plan": {
+        "miles": 4,
+        "yards": null,
+        "minutes": 40
+      },
+      "detail": "Easy, HR under 145. Four 20 s strides at the end, walk back.",
+      "template": null,
+      "week": 4,
+      "block": "base1",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2026-12-31:lift",
+      "day": "2026-12-31",
+      "start": "06:15",
+      "sport": "lift",
+      "title": "Lift B (light)",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "Deadlift 3x5, overhead press 3x5, dips 3 sets, split squat 3x8 each leg, hanging knee raise 3x10. Light: about 80% of last week's weights, no grinding.",
+      "template": "Lift B",
+      "week": 4,
+      "block": "base1",
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2026-12-31:pm",
+      "day": "2026-12-31",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 45 min easy",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 45
+      },
+      "detail": "Easy, HR under 125, with 4x1 min high cadence.",
+      "template": null,
+      "week": 4,
+      "block": "base1",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2027-01-02:brick",
+      "day": "2027-01-02",
+      "start": "08:00",
+      "sport": "brick",
+      "title": "Long ride 1 h 15 min, then run 10 min off the bike",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 85
+      },
+      "detail": "Indoors. Easy, HR under 130.\n40 to 60 g carbs and a bottle per hour.\nShoes on and out the door within 5 minutes. Run easy, short quick steps for the first 5 min.",
+      "template": null,
+      "week": 4,
+      "block": "base1",
+      "key": false,
+      "intensity": "easy",
+      "parts": [
+        {
+          "sport": "bike",
+          "minutes": 75,
+          "miles": null,
+          "yards": null
+        },
+        {
+          "sport": "run",
+          "minutes": 10,
+          "miles": 1,
+          "yards": null
+        }
+      ]
+    },
+    {
+      "source": "im27:2027-01-03:long",
+      "day": "2027-01-03",
+      "start": "08:00",
+      "sport": "run",
+      "title": "Long run 6 mi easy",
+      "plan": {
+        "miles": 6,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "Easy, HR under 145.\nStop rule: pain that changes your stride ends the run; the next run becomes an easy ride until two pain-free days.",
+      "template": null,
+      "week": 4,
+      "block": "base1",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2027-01-04:lift",
+      "day": "2027-01-04",
+      "start": "06:15",
+      "sport": "lift",
+      "title": "Lift A",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "Squat 3x5, bench 3x5, pull-ups 4 sets, barbell row 3x8, plank 3x45s. Add 5 lb if last week's sets were clean.",
+      "template": "Lift A",
+      "week": 5,
+      "block": "base2",
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2027-01-04:pm",
+      "day": "2027-01-04",
+      "start": "18:30",
+      "sport": "run",
+      "title": "Run 4 mi easy",
+      "plan": {
+        "miles": 4,
+        "yards": null,
+        "minutes": 40
+      },
+      "detail": "Easy and conversational, HR under 145.",
+      "template": null,
+      "week": 5,
+      "block": "base2",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2027-01-05:am",
+      "day": "2027-01-05",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim: 1,500 yd",
+      "plan": {
+        "miles": null,
+        "yards": 1500,
+        "minutes": null
+      },
+      "detail": "300 easy.\n10x100 with 20s rest, steady and even: same time on each.\n200 easy.",
+      "template": null,
+      "week": 5,
+      "block": "base2",
+      "key": false,
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2027-01-05:pm",
+      "day": "2027-01-05",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 1 h easy",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "Easy spin, HR under 125. Cadence 85 to 95. Indoors.",
+      "template": null,
+      "week": 5,
+      "block": "base2",
+      "key": false,
+      "intensity": "easy"
+    },
+    {
+      "source": "im27:2027-01-06:am",
+      "day": "2027-01-06",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim: 1,700 yd, aerobic",
+      "plan": {
+        "miles": null,
+        "yards": 1700,
+        "minutes": null
+      },
+      "detail": "300 easy.\n4x300 with 30s rest; pull buoy on the last one.\n200 easy.",
+      "template": null,
+      "week": 5,
+      "block": "base2",
+      "key": false,
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2027-01-06:pm",
+      "day": "2027-01-06",
+      "start": "18:30",
+      "sport": "run",
+      "title": "Run 6 mi with 6 hill strides",
+      "plan": {
+        "miles": 6,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "Easy, HR under 145, with 6x20 s uphill strides in the middle, walk down.",
+      "template": null,
+      "week": 5,
+      "block": "base2",
+      "key": true,
+      "intensity": "quality"
+    },
+    {
+      "source": "im27:2027-01-07:lift",
+      "day": "2027-01-07",
+      "start": "06:15",
+      "sport": "lift",
+      "title": "Lift B",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 60
+      },
+      "detail": "Deadlift 3x5, overhead press 3x5, dips 3 sets, split squat 3x8 each leg, hanging knee raise 3x10.",
+      "template": "Lift B",
+      "week": 5,
+      "block": "base2",
+      "intensity": "steady"
+    },
+    {
+      "source": "im27:2027-01-07:pm",
+      "day": "2027-01-07",
+      "start": "18:30",
+      "sport": "bike",
+      "title": "Ride 1 h 15 min with steady blocks",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 75
+      },
+      "detail": "10 min easy, then 3x12 min steady with 4 min easy between, easy to finish.\nHR: steady 135 to 145; past 150 back off.",
+      "template": null,
+      "week": 5,
+      "block": "base2",
+      "key": true,
+      "intensity": "quality"
+    },
+    {
+      "source": "im27:2027-01-08:am",
+      "day": "2027-01-08",
+      "start": "06:15",
+      "sport": "swim",
+      "title": "Swim: 1,100 yd technique",
+      "plan": {
+        "miles": null,
+        "yards": 1100,
+        "minutes": null
+      },
+      "detail": "200 easy.\n8x50 as 25 drill, 25 swim, 20s rest (catch-up, fingertip drag, 6-kick switch).\n4x50 build.\nRest easy.",
+      "template": null,
+      "week": 5,
+      "block": "base2",
+      "key": false,
+      "intensity": "technique"
+    },
+    {
+      "source": "im27:2027-01-09:brick",
+      "day": "2027-01-09",
+      "start": "08:00",
+      "sport": "brick",
+      "title": "Long ride 2 h 15 min, then run 15 min off the bike",
+      "plan": {
+        "miles": null,
+        "yards": null,
+        "minutes": 150
+      },
+      "detail": "Indoors. Easy, HR under 135.\n40 to 60 g carbs and a bottle per hour.\nShoes on and out the door within 5 minutes. Run easy, short quick steps for the first 5 min.",
+      "template": null,
+      "week": 5,
+      "block": "base2",
+      "key": true,
+      "intensity": "steady",
+      "parts": [
+        {
+          "sport": "bike",
+          "minutes": 135,
+          "miles": null,
+          "yards": null
+        },
+        {
+          "sport": "run",
+          "minutes": 15,
+          "miles": 1.5,
+          "yards": null
+        }
+      ]
+    },
+    {
+      "source": "im27:2027-01-10:long",
+      "day": "2027-01-10",
+      "start": "08:00",
+      "sport": "run",
+      "title": "Long run 10 mi easy",
+      "plan": {
+        "miles": 10,
+        "yards": null,
+        "minutes": 100
+      },
+      "detail": "Easy, HR under 145. From 75 min: 30 to 45 g carbs per hour.\nStop rule: pain that changes your stride ends the run; the next run becomes an easy ride until two pain-free days.",
+      "template": null,
+      "week": 5,
+      "block": "base2",
+      "key": true,
+      "intensity": "steady"
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "monday": "2026-12-07",
+      "block": "base1",
+      "recovery": false,
+      "swim_yd": 3500,
+      "bike_min": 240,
+      "run_mi": 16.5,
+      "lifts": 2,
+      "endurance_h": 7.9,
+      "lift_h": 2.5,
+      "long_ride_min": 90,
+      "long_run_mi": 7,
+      "ows": 0,
+      "note": "Already on the calendar; unchanged."
+    },
+    {
+      "week": 2,
+      "monday": "2026-12-14",
+      "block": "base1",
+      "recovery": false,
+      "swim_yd": 3800,
+      "bike_min": 250,
+      "run_mi": 18.5,
+      "lifts": 2,
+      "endurance_h": 8.5,
+      "lift_h": 2.5,
+      "long_ride_min": 120,
+      "long_run_mi": 8,
+      "ows": 0
+    },
+    {
+      "week": 3,
+      "monday": "2026-12-21",
+      "block": "base1",
+      "recovery": false,
+      "swim_yd": 3000,
+      "bike_min": 255,
+      "run_mi": 21,
+      "lifts": 2,
+      "endurance_h": 8.8,
+      "lift_h": 2.5,
+      "long_ride_min": 120,
+      "long_run_mi": 9,
+      "ows": 0,
+      "note": "Christmas Day (Fri) is off; no Friday swim."
+    },
+    {
+      "week": 4,
+      "monday": "2026-12-28",
+      "block": "base1",
+      "recovery": true,
+      "swim_yd": 2400,
+      "bike_min": 165,
+      "run_mi": 14,
+      "lifts": 2,
+      "endurance_h": 5.9,
+      "lift_h": 2,
+      "long_ride_min": 75,
+      "long_run_mi": 6,
+      "ows": 0,
+      "note": "Recovery week over New Year. Jan 1 (Fri) is off. Tuesday swim is the CSS test."
+    },
+    {
+      "week": 5,
+      "monday": "2027-01-04",
+      "block": "base2",
+      "recovery": false,
+      "swim_yd": 4300,
+      "bike_min": 270,
+      "run_mi": 21.5,
+      "lifts": 2,
+      "endurance_h": 9.5,
+      "lift_h": 2,
+      "long_ride_min": 135,
+      "long_run_mi": 10,
+      "ows": 0
+    }
+  ]
+}

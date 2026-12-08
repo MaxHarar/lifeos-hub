@@ -1,0 +1,14 @@
+# Key names the hub may hold. One per line. Nothing else is ever copied there.
+# Each job on the hub declares the names it needs in memory/jobkeys.ts and receives only those;
+# the door reads only its own two (door/keys.ts). This file holds names, never values.
+
+ELEVENLABS_API_KEY
+ELEVENLABS_VOICE_ID
+GARMIN_PERSONAL_API_KEY
+TWITTER_API_KEY
+TWITTER_API_KEY_SECRET
+X_BEARER_TOKEN
+TWITTER_CLIENT_ID
+TWITTER_CLIENT_SECRET
+TELEGRAM_BOT_TOKEN
+TELEGRAM_ALLOWED_USERS

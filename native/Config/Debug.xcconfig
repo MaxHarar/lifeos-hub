@@ -1,0 +1,12 @@
+// Debug.xcconfig. DEBUG is defined here and nowhere else, so `#if DEBUG` code (the loopback door) never reaches Release.
+#include "Base.xcconfig"
+
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG
+SWIFT_OPTIMIZATION_LEVEL = -Onone
+GCC_OPTIMIZATION_LEVEL = 0
+ONLY_ACTIVE_ARCH = YES
+DEBUG_INFORMATION_FORMAT = dwarf
+ENABLE_TESTABILITY = YES
+
+// Info-Debug.plist adds NSAllowsLocalNetworking and nothing else, for the local door on 127.0.0.1.
+INFOPLIST_FILE = Config/Info-Debug.plist

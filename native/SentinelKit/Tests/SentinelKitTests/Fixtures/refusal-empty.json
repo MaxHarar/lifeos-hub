@@ -1,0 +1,4 @@
+{
+  "status": 400,
+  "body": "{\"error\":{\"code\":\"empty\",\"message\":\"There is no message.\"}}"
+}

@@ -1,0 +1,4 @@
+{
+  "status": 404,
+  "body": "{\"error\":{\"code\":\"no_such_route\",\"message\":\"No such route.\"}}"
+}

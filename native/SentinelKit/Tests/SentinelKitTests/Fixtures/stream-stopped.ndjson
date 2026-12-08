@@ -1,0 +1,8 @@
+{"type":"accepted","id":11,"turn":11,"thread_id":"f25ee28e-78e5-4105-928c-f833cd37bebc","client_id":"fx-stop"}
+{"type":"delta","text":"word0 "}
+{"type":"delta","text":"word1 "}
+{"type":"delta","text":"word2 "}
+{"type":"delta","text":"word3 "}
+{"type":"delta","text":"word4 "}
+{"type":"delta","text":"word5 "}
+{"type":"error","code":"stopped","message":"Stopped from iphone-fx01.","id":11,"reply_id":12,"turn":11,"thread_id":"f25ee28e-78e5-4105-928c-f833cd37bebc"}

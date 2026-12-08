@@ -1,0 +1,4 @@
+{
+  "status": 400,
+  "body": "{\"error\":{\"code\":\"bad_client_id\",\"message\":\"client_id must be 1 to 64 letters, digits, - or _.\"}}"
+}

@@ -1,0 +1,13 @@
+# Build products of the native app. Never tracked: they are rebuilt from source and are large.
+SentinelKit/.build/
+SentinelKit/.swiftpm/
+.build/
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+# Derived data and build logs the build steps kept beside the project (451 MB on 2026-12-07).
+.build-surface/
+# A local clone of the life-distributable exemplar, read for research; it is someone else's repository.
+.scratch/

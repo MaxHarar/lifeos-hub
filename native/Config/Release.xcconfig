@@ -1,0 +1,13 @@
+// Release.xcconfig. No DEBUG: the only door compiled in is the hub (PLAN § 13).
+#include "Base.xcconfig"
+
+SWIFT_ACTIVE_COMPILATION_CONDITIONS =
+SWIFT_COMPILATION_MODE = wholemodule
+SWIFT_OPTIMIZATION_LEVEL = -O
+DEBUG_INFORMATION_FORMAT = dwarf-with-dsym
+VALIDATE_PRODUCT = YES
+// No get-task-allow in Release: Xcode injects it for builds it signs to run locally, and release-scan found it there.
+CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO
+
+// Info.plist has no NSAppTransportSecurity and no CFBundleURLTypes.
+INFOPLIST_FILE = Config/Info.plist

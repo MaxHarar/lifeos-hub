@@ -1,0 +1,22 @@
+{
+  "note": "The hub's secret scanners, pinned to the versions the Mac runs (measured 2026-12-07: gitleaks 8.30.1, trufflehog 3.99.2). SHA-256 values are copied from each release's own checksums file (gitleaks_8.30.1_checksums.txt, trufflehog_3.99.2_checksums.txt) on 2026-12-07. install-hub.ts refuses a download whose SHA-256 differs.",
+  "platform": "linux-amd64",
+  "scanners": [
+    {
+      "name": "gitleaks",
+      "version": "8.30.1",
+      "url": "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz",
+      "sha256": "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb",
+      "binary": "gitleaks",
+      "versionArgs": ["version"]
+    },
+    {
+      "name": "trufflehog",
+      "version": "3.99.2",
+      "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.99.2/trufflehog_3.99.2_linux_amd64.tar.gz",
+      "sha256": "3c7b0d1dc4278294269bfdd7594bca8bb28c78da0a4a06ad202ded37b48deca4",
+      "binary": "trufflehog",
+      "versionArgs": ["--version"]
+    }
+  ]
+}

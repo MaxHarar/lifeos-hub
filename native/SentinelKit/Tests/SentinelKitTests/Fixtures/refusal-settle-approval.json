@@ -1,0 +1,4 @@
+{
+  "status": 404,
+  "body": "{\"error\":{\"code\":\"no_such_card\",\"message\":\"That card is not in the feed.\"}}"
+}

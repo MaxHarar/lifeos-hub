@@ -1,0 +1,4 @@
+{
+  "status": 404,
+  "body": "{\"error\":{\"code\":\"no_such_approval\",\"message\":\"That approval is no longer waiting.\"}}"
+}

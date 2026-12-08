@@ -1,0 +1,4 @@
+{
+  "status": 400,
+  "body": "{\"error\":{\"code\":\"bad_json\",\"message\":\"The body is not JSON.\"}}"
+}

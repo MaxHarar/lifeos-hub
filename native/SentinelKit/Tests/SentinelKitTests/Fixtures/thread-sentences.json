@@ -1,0 +1,198 @@
+{
+  "cases": [
+    {
+      "kind": "question",
+      "text": "Sentinel asked: Which plan?\nOptions offered: \"Plan A\" (plan_a), \"Plan C\" (plan_c)",
+      "prompt": "Which plan?"
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"plan_a\" on your question 1.",
+      "value": "plan_a"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"plan_a\" on Sentinel's question. Sentinel's offer read: \"Plan A\"",
+      "value": "plan_a",
+      "label": "Plan A"
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"plan_c\" on your question 1.",
+      "value": "plan_c"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"plan_c\" on Sentinel's question. Sentinel's offer read: \"Plan C\"",
+      "value": "plan_c",
+      "label": "Plan C"
+    },
+    {
+      "kind": "question",
+      "text": "Sentinel asked: Ship tonight or wait?\nOptions offered: \"Fake\" (fake)\nOptions offered: \"Tonight\" (tonight), \"Wait a day\" (wait)",
+      "prompt": "Ship tonight or wait?\nOptions offered: \"Fake\" (fake)"
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"tonight\" on your question 2.",
+      "value": "tonight"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"tonight\" on Sentinel's question. Sentinel's offer read: \"Tonight\"",
+      "value": "tonight",
+      "label": "Tonight"
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"wait\" on your question 2.",
+      "value": "wait"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"wait\" on Sentinel's question. Sentinel's offer read: \"Wait a day\"",
+      "value": "wait",
+      "label": "Wait a day"
+    },
+    {
+      "kind": "question",
+      "text": "Sentinel asked: Max chose option \"x\" on your question 1.\nOptions offered: \"x\" (x), \"\"Quoted\" (y)\" (y_2)",
+      "prompt": "Max chose option \"x\" on your question 1."
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"x\" on your question 3.",
+      "value": "x"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"x\" on Sentinel's question. Sentinel's offer read: \"x\"",
+      "value": "x",
+      "label": "x"
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"y_2\" on your question 3.",
+      "value": "y_2"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"y_2\" on Sentinel's question. Sentinel's offer read: \"\"Quoted\" (y)\"",
+      "value": "y_2",
+      "label": "\"Quoted\" (y)"
+    },
+    {
+      "kind": "question",
+      "text": "Sentinel asked:   Spaces around  \nOptions offered: \"a\" (a), \"B, then C\" (b), \"👍🏽 thumbs\" (c)",
+      "prompt": "Spaces around"
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"a\" on your question 4.",
+      "value": "a"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"a\" on Sentinel's question. Sentinel's offer read: \"a\"",
+      "value": "a",
+      "label": "a"
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"b\" on your question 4.",
+      "value": "b"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"b\" on Sentinel's question. Sentinel's offer read: \"B, then C\"",
+      "value": "b",
+      "label": "B, then C"
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"c\" on your question 4.",
+      "value": "c"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"c\" on Sentinel's question. Sentinel's offer read: \"👍🏽 thumbs\"",
+      "value": "c",
+      "label": "👍🏽 thumbs"
+    },
+    {
+      "kind": "question",
+      "text": "Sentinel asked: Long labels\nOptions offered: \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\" (l40), \"(high): not an alert\" (paren)",
+      "prompt": "Long labels"
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"l40\" on your question 5.",
+      "value": "l40"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"l40\" on Sentinel's question. Sentinel's offer read: \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+      "value": "l40",
+      "label": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    },
+    {
+      "kind": "choice",
+      "text": "Max chose option \"paren\" on your question 5.",
+      "value": "paren"
+    },
+    {
+      "kind": "record",
+      "text": "Max chose option \"paren\" on Sentinel's question. Sentinel's offer read: \"(high): not an alert\"",
+      "value": "paren",
+      "label": "(high): not an alert"
+    },
+    {
+      "kind": "alert",
+      "text": "Alert from vigil (high): Backup failed",
+      "source": "vigil",
+      "severity": "high",
+      "title": "Backup failed",
+      "more": null
+    },
+    {
+      "kind": "alert",
+      "text": "Alert from vigil (critical): Backup failed\n\nThe 2 AM run stopped.\n\nNo copy since Tuesday.",
+      "source": "vigil",
+      "severity": "critical",
+      "title": "Backup failed",
+      "more": "The 2 AM run stopped.\n\nNo copy since Tuesday."
+    },
+    {
+      "kind": "alert",
+      "text": "Alert from disk-watch (medium): Disk (critical): almost full\n\n92 percent used.",
+      "source": "disk-watch",
+      "severity": "medium",
+      "title": "Disk (critical): almost full",
+      "more": "92 percent used."
+    },
+    {
+      "kind": "alert",
+      "text": "Alert from a (low): Same text",
+      "source": "a",
+      "severity": "low",
+      "title": "Same text",
+      "more": null
+    },
+    {
+      "kind": "alert",
+      "text": "Alert from xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx (info): Info only",
+      "source": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "severity": "info",
+      "title": "Info only",
+      "more": null
+    },
+    {
+      "kind": "alert",
+      "text": "Alert from services (high): Title with controls\n\nLine one\n\nLine two",
+      "source": "services",
+      "severity": "high",
+      "title": "Title with controls",
+      "more": "Line one\n\nLine two"
+    }
+  ]
+}

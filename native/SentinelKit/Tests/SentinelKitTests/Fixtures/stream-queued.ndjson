@@ -1,0 +1,4 @@
+{"type":"accepted","id":8,"turn":8,"thread_id":"f25ee28e-78e5-4105-928c-f833cd37bebc","client_id":"fx-queued"}
+{"type":"queued","ahead":1}
+{"type":"delta","text":"**Heard.** You said `queued behind the slow one`.\n\n- one\n- two"}
+{"type":"done","id":8,"reply_id":10,"turn":8,"thread_id":"f25ee28e-78e5-4105-928c-f833cd37bebc"}

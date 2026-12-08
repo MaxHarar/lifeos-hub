@@ -1,0 +1,3 @@
+{"type":"accepted","id":1,"turn":1,"thread_id":"f25ee28e-78e5-4105-928c-f833cd37bebc","client_id":"fx-reply"}
+{"type":"delta","text":"**Heard.** You said `Hello from the fixture recorder`.\n\n- one\n- two"}
+{"type":"done","id":1,"reply_id":2,"turn":1,"thread_id":"f25ee28e-78e5-4105-928c-f833cd37bebc"}

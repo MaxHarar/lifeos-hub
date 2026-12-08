@@ -1,0 +1,140 @@
+{
+  "recorded_by": "native/tools/record-fixtures.ts",
+  "source": "the door as last committed (git archive HEAD)",
+  "door": {
+    "commit": "dev",
+    "api": null,
+    "catalog": null,
+    "features": null
+  },
+  "shapes": {
+    "GET /feed": {
+      "items": [],
+      "last_finished": {
+        "row_id": "number",
+        "title": "string",
+        "ts": "string"
+      }
+    },
+    "GET /feed (approval)": {
+      "items": [
+        {
+          "approval": {
+            "chars": "number",
+            "detail": "string",
+            "expires": "string",
+            "hash": "string",
+            "id": "number",
+            "lines": "number",
+            "tool": "string"
+          },
+          "id": "number",
+          "kind": "string",
+          "row_id": "number",
+          "title": "string",
+          "ts": "string",
+          "turn": "number"
+        }
+      ],
+      "last_finished": {
+        "row_id": "number",
+        "title": "string",
+        "ts": "string"
+      }
+    },
+    "GET /health": {
+      "busy": "boolean",
+      "commit": "string",
+      "last_message_at": "null",
+      "memory_age_s": "null",
+      "queued": "number",
+      "status": "string",
+      "thread_id": "string",
+      "voice": "boolean"
+    },
+    "GET /passkey": {
+      "enroll_open": "boolean",
+      "enrolled": "boolean",
+      "required": "boolean",
+      "rp_id": "null"
+    },
+    "GET /session": {
+      "thread_id": "string",
+      "token": "string"
+    },
+    "GET /thread": {
+      "rows": [
+        {
+          "client_id": "string",
+          "device": "string",
+          "id": "number",
+          "role": "string",
+          "text": "string",
+          "ts": "string",
+          "turn": "number"
+        }
+      ],
+      "thread_id": "string"
+    },
+    "POST /approve": {
+      "decision": "string",
+      "id": "number"
+    },
+    "POST /stop": {
+      "stopped": "boolean"
+    },
+    "POST /voice/transcribe": {
+      "text": "string"
+    },
+    "stream:accepted": {
+      "client_id": "string",
+      "id": "number",
+      "thread_id": "string",
+      "turn": "number",
+      "type": "string"
+    },
+    "stream:activity": {
+      "tool": "string",
+      "type": "string"
+    },
+    "stream:approval": {
+      "id": "number",
+      "turn": "number",
+      "type": "string"
+    },
+    "stream:approval_closed": {
+      "id": "number",
+      "outcome": "string",
+      "type": "string"
+    },
+    "stream:delta": {
+      "text": "string",
+      "type": "string"
+    },
+    "stream:done": {
+      "id": "number",
+      "reply_id": "number",
+      "thread_id": "string",
+      "turn": "number",
+      "type": "string"
+    },
+    "stream:duplicate": {
+      "id": "number",
+      "turn": "number",
+      "type": "string"
+    },
+    "stream:error": {
+      "code": "string",
+      "id": "number",
+      "message": "string",
+      "reply_id": "number",
+      "thread_id": "string",
+      "turn": "number",
+      "type": "string"
+    },
+    "stream:queued": {
+      "ahead": "number",
+      "type": "string"
+    }
+  }
+}

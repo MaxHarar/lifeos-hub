@@ -1,0 +1,4 @@
+{
+  "status": 403,
+  "body": "{\"error\":{\"code\":\"token_missing\",\"message\":\"The session token is missing or wrong.\"}}"
+}

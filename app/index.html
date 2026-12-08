@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sentinel">
+<title>Sentinel</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="app" id="app" data-view="feed">
+  <header class="bar">
+    <div class="bar-in col">
+      <button type="button" class="back" id="back" aria-label="Back to the feed" hidden><span class="back-count" id="back-count" hidden></span></button>
+      <svg class="mark" id="mark" data-state="connecting" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.6" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="12" cy="12" r="2.9" fill="currentColor"/></svg>
+      <h1 class="title">Sentinel</h1>
+      <span class="status" id="status">Connecting</span>
+      <button type="button" class="icon-btn speak" id="speak" aria-pressed="false" aria-label="Speak replies" hidden></button>
+      <button type="button" class="view" id="view">Conversation</button>
+    </div>
+  </header>
+
+  <div class="panes" id="panes">
+    <section class="pane feed-pane" id="feed-pane" aria-label="Feed">
+      <div class="col feed-col">
+        <h2 class="feed-head" id="feed-head">Needs you</h2>
+        <div id="feed"><div class="skeleton" aria-hidden="true"><span></span><span></span><span></span></div></div>
+      </div>
+    </section>
+
+    <section class="pane thread-pane" id="thread-pane" aria-label="Conversation">
+      <div class="thread" id="thread">
+        <div class="col thread-col">
+          <div class="older" id="older"></div>
+          <div class="rows" id="rows"></div>
+          <div class="live-area" id="live-area"></div>
+        </div>
+      </div>
+      <button type="button" class="pill" id="pill" hidden>New reply</button>
+    </section>
+
+    <section class="pane training-pane" id="training-pane" aria-label="Training">
+      <div class="col training-col" id="training"></div>
+    </section>
+
+    <section class="pane made-pane" id="made-pane" aria-label="Made">
+      <div class="col made-col" id="made"></div>
+    </section>
+
+    <div class="dock">
+      <div class="col dock-col">
+        <button type="button" class="waiting-line" id="waiting-line" hidden></button>
+        <div class="notice" id="notice" role="alert" hidden></div>
+        <div class="hint" id="hint" hidden></div>
+        <form class="composer" id="composer" autocomplete="off">
+          <label class="sr" for="message">Message</label>
+          <div class="field">
+            <textarea id="message" rows="1" placeholder="Message Sentinel" enterkeyhint="send"></textarea>
+            <div class="listening" id="listening" hidden><span class="rec-dot" aria-hidden="true"></span><span id="listening-text">Listening</span></div>
+          </div>
+          <button type="button" class="slot talk" id="talk" aria-label="Hold to talk" hidden></button>
+          <button type="submit" class="slot send" id="send" aria-label="Send"></button>
+          <button type="button" class="slot stop" id="stop" aria-label="Stop" hidden></button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden><span id="toast-text">Dismissed</span><button type="button" id="toast-undo">Undo</button></div>
+  <div class="sr" id="announce" aria-live="polite"></div>
+</div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

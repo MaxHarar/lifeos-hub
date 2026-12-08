@@ -1,0 +1,4 @@
+{"type":"accepted","id":3,"turn":3,"thread_id":"f25ee28e-78e5-4105-928c-f833cd37bebc","client_id":"fx-tool"}
+{"type":"activity","tool":"Bash"}
+{"type":"delta","text":"Done. The listing came back."}
+{"type":"done","id":3,"reply_id":4,"turn":3,"thread_id":"f25ee28e-78e5-4105-928c-f833cd37bebc"}

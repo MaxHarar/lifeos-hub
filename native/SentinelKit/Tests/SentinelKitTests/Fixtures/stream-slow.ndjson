@@ -1,0 +1,14 @@
+{"type":"accepted","id":7,"turn":7,"thread_id":"f25ee28e-78e5-4105-928c-f833cd37bebc","client_id":"fx-slow"}
+{"type":"delta","text":"word0 "}
+{"type":"delta","text":"word1 "}
+{"type":"delta","text":"word2 "}
+{"type":"delta","text":"word3 "}
+{"type":"delta","text":"word4 "}
+{"type":"delta","text":"word5 "}
+{"type":"delta","text":"word6 "}
+{"type":"delta","text":"word7 "}
+{"type":"delta","text":"word8 "}
+{"type":"delta","text":"word9 "}
+{"type":"delta","text":"word10 "}
+{"type":"delta","text":"word11 "}
+{"type":"done","id":7,"reply_id":9,"turn":7,"thread_id":"f25ee28e-78e5-4105-928c-f833cd37bebc"}
