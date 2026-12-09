@@ -2,7 +2,7 @@
 
 One always-on AI assistant on a private server, with every device as a window onto the same conversation.
 
-I run a personal AI harness called LifeOS. It used to exist only while a terminal session was open on one Mac, and every new session on a phone or another machine started cold. The hub fixes that. The thread, the memory and the work live on a small server I own, and my devices attach to it. The assistant is called Sentinel.
+I run a personal AI harness called [LifeOS](https://github.com/danielmiessler/LifeOS), an open source project by Daniel Miessler that I have customized heavily for my own use. It used to exist only while a terminal session was open on one Mac, and every new session on a phone or another machine started cold. The hub fixes that. The thread, the memory and the work live on a small server I own, and my devices attach to it. The assistant is called Sentinel.
 
 <p>
   <img src="docs/screens/feed-approval-dark.png" width="260" alt="The feed with an approval card waiting">
